@@ -1,0 +1,6 @@
+Today I learned how to create basic DAX measures in power BI using SUM,COUNT, and AVERAGE functions.
+I understood that measures are dynamic calculations that change based on filters and visuals
+The total sales card shows the overall sum of the sales column, The count card shows how many records are present,
+          and the average card shows the mean value.
+
+This helped me understood how power BI performs real-time calculations instead of storing values.
